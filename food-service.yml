@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/jdbc_learning
     username: root
-    password: piyush
+    password: "{cipher}d8f6d18150892041ec3fd2da268082950d28d12c97aadc0353ad7b0bdcf6943a"
     driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
 #    database-platform: org.hibernate.dialect.MySQL8Dialect
